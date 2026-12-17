@@ -95,8 +95,10 @@
     .me { color: var(--ink); }
     .conf { display: inline-block; padding-bottom: 4px; }
     .conf strong { color: #b0141f; font-weight: 600; }
-    .tag { color: var(--accent); text-decoration: none; padding-right: 2px; }
+    .tag { display: inline-block; color: var(--accent); text-decoration: none; padding-right: 2px; }
     .tagsep { padding: 4px; }
+    #teaching .svc + .svc { margin-top: 6px; }
+    .course-num { white-space: nowrap; }
     .svc { margin: 0; line-height: 1.8; }
     .badge {
       display: inline-block; margin-bottom: 4px; padding: .35em .65em; border-radius: .25rem;
@@ -114,6 +116,8 @@
       h2 { margin-top: 44px; }
       .news li { grid-template-columns: 70px minmax(0, 1fr); gap: 12px; }
       .news .when { font-size: 13px; }
+      .paper, .svc { overflow-wrap: anywhere; }
+      .links { min-width: 0; }
     }
   </style>
 </head>
@@ -130,35 +134,39 @@
         <a href="https://www.linkedin.com/in/yueqi-song-26664622b" target="_blank">LinkedIn</a>
         <a href="assets/wechat.jpg" target="_blank">WeChat</a>
         <a href="assets/CV.pdf" target="_blank">CV</a>
-        <a href="assets/Yueqi_s_Master_Thesis.pdf" target="_blank">Master Thesis</a>
+        <a href="assets/Yueqi_s_Master_Thesis.pdf" target="_blank">Master’s Thesis</a>
       </nav>
-      <p class="updated">Updated <span id="updated">Oct 2026</span></p>
+      <p class="updated">Updated <span id="updated">Dec 2026</span></p>
     </aside>
 
     <main>
       <section class="bio">
-        <p>I am a second year PhD student at Carnegie Mellon University, where I am doing research in Natural Language Processing. I am very grateful to be advised by <a href="http://www.phontron.com/" target="_blank">Professor Graham Neubig</a>. Previously, I worked closely with <a href="https://xiangyue9607.github.io/" target="_blank">Xiang Yue</a>. I also pursued a BS/MS at CMU, with a dual degree in Computer Science and Statistics and Machine Learning.</p>
-        <p>I work on agents, especially AI4Science, generalist agentic evaluation and training, and LLM for robotics. I am currently funded by the Meta AIM Fellowship. I am also open to exploring interesting new directions. For more details, please check my <a href="assets/CV.pdf" target="_blank">CV</a> or hit me up on my <a href="mailto:yueqis@cs.cmu.edu">email</a> :)</p>
+        <p>I am a second-year PhD student at the <a href="https://www.lti.cmu.edu/" target="_blank">Language Technologies Institute</a> at Carnegie Mellon University, advised by <a href="https://www.phontron.com/" target="_blank">Professor Graham Neubig</a>. I am also a part-time visiting researcher at Meta through the AI Mentorship (AIM) program.</p>
+        <p>I study how AI agents learn from experience and how to <a href="#pace">evaluate their capabilities</a>. I’m especially interested in <a href="#visualpuzzles">multimodal reasoning</a> and in building agents for <a href="#sciprogrambench">scientific discovery</a> and <a href="#indoorr2x">robotics</a>.</p>
+        <p>During my BS/MS at CMU, I studied computer science, statistics, and machine learning. I worked closely with <a href="https://xiangyue9607.github.io/" target="_blank">Xiang Yue</a>. See my <a href="assets/CV.pdf" target="_blank">CV</a> or <a href="mailto:yueqis@cs.cmu.edu">email me</a>&nbsp;:)</p>
       </section>
 
       <section id="news">
         <h2>News</h2>
         <div class="news-wrap"><div class="news-box">
         <ul class="news">
+          <li><span class="when">Dec 2026</span><span>Our review on <a href="#learning-from-use">test-time learning</a> was accepted by Nature Reviews Computing!</span></li>
           <li><span class="when">Oct 2026</span><span>Started the Meta AIM Fellowship!</span></li>
+          <li><span class="when">Sep 2026</span><span><a href="#pace">PACE</a> was accepted to NeurIPS 2026!</span></li>
           <li><span class="when">Jul 2026</span><span>Invited talk on <a href="#pace">PACE</a> at <a href="https://www.fiddler.ai/" target="_blank">Fiddler AI</a>.</span></li>
-          <li><span class="when">Jun 2026</span><span><a href="#fieldworkarena">FieldWorkArena</a> is accepted to ICPR 2026.</span></li>
-          <li><span class="when">May 2026</span><span>Started an internship at <a href="https://www.microsoft.com/" target="_blank">Microsoft</a>, working on leveraging user actions for proactive agent support.</span></li>
-          <li><span class="when">May 2026</span><span><a href="#visualpuzzles">VisualPuzzles</a> is accepted to ICML 2026!</span></li>
-          <li><span class="when">Jan 2026</span><span><a href="#adp">Agent Data Protocol</a> is accepted to ICLR 2026 as an oral!</span></li>
+          <li><span class="when">Jun 2026</span><span><a href="#indoorr2x">IndoorR2X</a> was accepted to IROS 2026.</span></li>
+          <li><span class="when">Jun 2026</span><span><a href="#fieldworkarena">FieldWorkArena</a> was accepted to ICPR 2026.</span></li>
+          <li><span class="when">May 2026</span><span>Started an internship at <a href="https://www.microsoft.com/" target="_blank">Microsoft</a>, studying how AI agents can use context to offer timely assistance.</span></li>
+          <li><span class="when">May 2026</span><span><a href="#visualpuzzles">VisualPuzzles</a> was accepted to ICML 2026!</span></li>
+          <li><span class="when">Jan 2026</span><span><a href="#adp">Agent Data Protocol</a> was accepted for an oral presentation at ICLR 2026!</span></li>
           <li><span class="when">Nov 2025</span><span>Invited talks on <a href="#adp">Agent Data Protocol</a> at <a href="https://blogs.microsoft.com/blog/2025/01/13/introducing-core-ai-platform-and-tools/" target="_blank">Microsoft</a>, <a href="https://machinelearning.apple.com/" target="_blank">Apple</a>, <a href="https://www.fujitsu.com/global/about/research/" target="_blank">Fujitsu</a>, and <a href="https://nice-nlp.github.io/" target="_blank">NICE</a>.</span></li>
             <li><span class="when">Aug 2025</span><span>Started my PhD at <a href="https://www.lti.cs.cmu.edu/" target="_blank">CMU LTI</a>!</span></li>
             <li><span class="when">Aug 2025</span><span>Two papers accepted to EMNLP 2025, one as an oral.</span></li>
             <li><span class="when">May 2025</span><span>Two papers accepted to ACL 2025.</span></li>
             <li><span class="when">Apr 2025</span><span>Invited talk on <a href="#visualpuzzles">VisualPuzzles</a> at <a href="https://hub.opencompass.org.cn/home" target="_blank">OpenCompass</a>, <a href="https://www.modelscope.cn/home" target="_blank">ModelScope</a>, and other organizations.</span></li>
             <li><span class="when">Mar 2025</span><span>Joining <a href="https://www.lti.cs.cmu.edu/" target="_blank">CMU LTI</a> <a href="https://www.cs.cmu.edu/~neulab/" target="_blank">NeuLab</a> as a PhD student starting from 2025 Fall!</span></li>
-            <li><span class="when">Jan 2025</span><span><a href="#pangea">Pangea</a> and <a href="#openhands">OpenHands</a> are accepted to ICLR 2025!</span></li>
-            <li><span class="when">Jan 2025</span><span>Invited talk on <a href="#pangea">Pangea</a> at <a href="https://lifeattiktok.com/" target="_blank">TikTok</a>; Pangea is on <a href="https://www.cs.cmu.edu/news/2025/pangea" target="_blank">CMU news</a>!</span></li>
+            <li><span class="when">Jan 2025</span><span><a href="#pangea">Pangea</a> and <a href="#openhands">OpenHands</a> were accepted to ICLR 2025!</span></li>
+            <li><span class="when">Jan 2025</span><span>Invited talk on <a href="#pangea">Pangea</a> at <a href="https://lifeattiktok.com/" target="_blank">TikTok</a>. Pangea was featured in <a href="https://www.cs.cmu.edu/news/2025/pangea" target="_blank">CMU news</a>!</span></li>
             <li><span class="when">Dec 2024</span><span>Invited talk on <a href="#api-agents">API-Based Agent</a> at <a href="https://www.camel-ai.org/" target="_blank">CAMEL-AI</a> (<a href="https://www.youtube.com/watch?v=EKvXJf3-EhQ" target="_blank">video</a>).</span></li>
             <li><span class="when">Nov 2024</span><span>Our work on <a href="#transcreation">image transcreation</a> won the <a href="https://2024.emnlp.org/program/best_papers/" target="_blank">Best Paper Award</a> at EMNLP 2024!</span></li>
             <li><span class="when">Aug 2024</span><span>Started research at <a href="https://www.cs.cmu.edu/~neulab/" target="_blank">CMU NeuLab</a> as a BS/MS student! :)</span></li>
@@ -172,14 +180,14 @@
         <p class="paper" id="learning-from-use">
           <span class="papertitle">Learning from Use: Test-Time Learning in Large Language Models and Agents</span><br>
           Weihao Xuan, Qingcheng Zeng, Jiarui Liu, Rui Yang, Yunze Xiao, Yinxi Li, Zeqi Zhou, Weiwei Sun, Heli Qi, Leyang Cui, Tianhao Ma, Hanqun Cao, Junjue Wang, Tianyu Liu, Weihua Du, <span class="me">Yueqi Song</span>, Jiayi Geng, Matthew Yu Heng Wong, Rob Voigt, Chuan Hong, Xiang Yue, Jen-tse Huang, Xuhai Xu, Yifan Peng, Pheng-Ann Heng, Yiming Yang, Bernhard Schölkopf, Zhijing Jin, Nan Liu, Naoto Yokoya, Mona Diab<br>
-          <span class="conf">Preprint</span><br>
+          <span class="conf">Nature Reviews Computing (accepted)</span><br>
           <a class="tag" href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7319678" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7319678" target="_blank">Abstract</a>
         </p>
         <p class="paper" id="pace">
           <span class="papertitle">PACE: A Proxy for Agentic Capability Evaluation</span><br>
           <span class="me">Yueqi Song</span>, Lintang Sutawika, Jiarui Liu, Lindia Tjuatja, Jiayi Geng, Yunze Xiao, Daniel Lee, Aditya Bharat Soni, Vincent Lo, Xiang Yue, Graham Neubig<br>
-          <span class="conf">Under Review</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2607.02032" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2607.02032" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://github.com/neulab/pace" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://huggingface.co/datasets/neulab/pace-bench" target="_blank">Dataset</a>
+          <span class="conf">NeurIPS 2026</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2607.02032" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2607.02032" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://github.com/neulab/pace" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://huggingface.co/datasets/neulab/pace-bench" target="_blank">Dataset</a><span class="tagsep">|</span><a class="tag" href="https://openreview.net/forum?id=tkOFdQaXLa" target="_blank">OpenReview</a>
         </p>
         <p class="paper" id="adp">
           <span class="papertitle">Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents</span><br>
@@ -187,59 +195,47 @@
           <span class="conf">ICLR 2026 <strong>(Oral)</strong></span><br>
           <a class="tag" href="https://arxiv.org/pdf/2510.24702" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2510.24702" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://www.agentdataprotocol.com/" target="_blank">Website</a><span class="tagsep">|</span><a class="tag" href="https://github.com/neulab/agent-data-protocol" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://huggingface.co/collections/neulab/agent-data-protocol" target="_blank">Dataset</a>
         </p>
-        <p class="paper" id="privacy">
-          <span class="papertitle">Say Something Else: Rethinking Contextual Privacy as Information Sufficiency</span><br>
-          Yunze Xiao, Wenkai Li, Xiaoyuan Wu, Ningshan Ma, <span class="me">Yueqi Song</span>, Weihao Xuan<br>
-          <span class="conf">Under Review</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2604.06409" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2604.06409" target="_blank">Abstract</a>
+        <p class="paper" id="visualpuzzles">
+          <span class="papertitle">VisualPuzzles: Decoupling Multimodal Reasoning Evaluation from Domain Knowledge</span><br>
+          <span class="me">Yueqi Song<sup>*</sup></span>, Tianyue Ou<sup>*</sup>, Yibo Kong<sup>†</sup>, Zecheng Li<sup>†</sup>, Graham Neubig, Xiang Yue<br>
+          <span class="conf">ICML 2026</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2504.10342.pdf" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2504.10342" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://neulab.github.io/VisualPuzzles/" target="_blank">Leaderboard</a><span class="tagsep">|</span><a class="tag" href="https://github.com/neulab/VisualPuzzles" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://proceedings.mlr.press/v306/song26s.html" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="indoorr2x">
           <span class="papertitle">IndoorR2X: Indoor Robot-to-Everything Coordination with LLM-Driven Planning</span><br>
-          Fan Yang, Soumya Teotia, Shaunak A Mehta, Prajit KrisshnaKumar, Quanting Xie, Jun Liu, <span class="me">Yueqi Song</span>, Wenkai Li, Atsunori Moteki, Kanji Uchino, Yonatan Bisk<br>
-          <span class="conf">Under Review</span><br>
+          Fan Yang, Soumya Teotia, Shaunak A. Mehta, Prajit KrisshnaKumar, Quanting Xie, Jun Liu, <span class="me">Yueqi Song</span>, Wenkai Li, Atsunori Moteki, Kanji Uchino, Yonatan Bisk<br>
+          <span class="conf">IROS 2026</span><br>
           <a class="tag" href="https://arxiv.org/pdf/2603.20182" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2603.20182" target="_blank">Abstract</a>
+        </p>
+        <p class="paper" id="fieldworkarena">
+          <span class="papertitle">FieldWorkArena: Agentic AI Benchmark for Real Field Work Tasks</span><br>
+          Jun Takahashi, Atsunori Moteki, Akiyoshi Uchida, Shoichi Masui, Fan Yang, Kanji Uchino, <span class="me">Yueqi Song</span>, Yonatan Bisk, Graham Neubig, Ikuo Kusajima, Yasuto Watanabe, Hiroyuki Ishida, Koki Nakagawa, Shan Jiang<br>
+          <span class="conf">ICPR 2026</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2505.19662" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2505.19662" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://link.springer.com/chapter/10.1007/978-3-032-31663-9_7" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="cultural">
           <span class="papertitle">Grounding Multilingual Multimodal LLMs With Cultural Knowledge</span><br>
           Jean de Dieu Nyandwi, <span class="me">Yueqi Song</span>, Simran Khanuja, Graham Neubig<br>
           <span class="conf">EMNLP 2025 <strong>(Oral)</strong></span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2508.07414" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2508.07414" target="_blank">Abstract</a>
+          <a class="tag" href="https://arxiv.org/pdf/2508.07414" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2508.07414" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2025.emnlp-main.1232/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="socratic">
           <span class="papertitle">Synthetic Socratic Debates: Examining Persona Effects on Moral Decision and Persuasion Dynamics</span><br>
           Jiarui Liu, <span class="me">Yueqi Song<sup>*</sup></span>, Yunze Xiao<sup>*</sup>, Mingqian Zheng<sup>*</sup>, Lindia Tjuatja, Jana Schaich Borg, Mona Diab, Maarten Sap<br>
           <span class="conf">EMNLP 2025</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2506.12657" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2506.12657" target="_blank">Abstract</a>
-        </p>
-        <p class="paper" id="fieldworkarena">
-          <span class="papertitle">FieldWorkArena: Agentic AI Benchmark for Real Field Work Tasks</span><br>
-          Atsunori Moteki, Shoichi Masui, Fan Yang, <span class="me">Yueqi Song</span>, Yonatan Bisk, Graham Neubig, Ikuo Kusajima, Yasuto Watanabe, Hiroyuki Ishida, Jun Takahashi, Shan Jiang<br>
-          <span class="conf">ICPR 2026</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2505.19662" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2505.19662" target="_blank">Abstract</a>
-        </p>
-        <p class="paper" id="visualpuzzles">
-          <span class="papertitle">VisualPuzzles: Decoupling Multimodal Reasoning Evaluation from Domain Knowledge</span><br>
-          <span class="me">Yueqi Song<sup>*</sup></span>, Tianyue Ou<sup>*</sup>, Yibo Kong<sup>†</sup>, Zecheng Li<sup>†</sup>, Graham Neubig, Xiang Yue<br>
-          <span class="conf">ICML 2026</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2504.10342.pdf" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2504.10342" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://neulab.github.io/VisualPuzzles/" target="_blank">Leaderboard</a><span class="tagsep">|</span><a class="tag" href="https://github.com/neulab/VisualPuzzles" target="_blank">Code</a>
-        </p>
-        <p class="paper" id="skillweaver">
-          <span class="papertitle">SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills</span><br>
-          Boyuan Zheng<sup>*</sup>, Michael Y Fatemi<sup>*</sup>, Xiaolong Jin<sup>*</sup>, Zora Zhiruo Wang, Apurva Gandhi, <span class="me">Yueqi Song</span>, Yu Gu, Jayanth Srinivasa, Gaowen Liu, Graham Neubig, Yu Su<br>
-          <span class="conf">Under Review</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2504.07079" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2504.07079" target="_blank">Abstract</a>
+          <a class="tag" href="https://arxiv.org/pdf/2506.12657" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2506.12657" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2025.emnlp-main.831/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="api-agents">
           <span class="papertitle">Beyond Browsing: API-Based Web Agents</span><br>
-          <span class="me">Yueqi Song</span>, Frank Xu, Shuyan Zhou, Graham Neubig<br>
+          <span class="me">Yueqi Song</span>, Frank F. Xu, Shuyan Zhou, Graham Neubig<br>
           <span class="conf">ACL 2025 (Findings)</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2410.16464" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2410.16464" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://yueqis.github.io/API-Based-Agent/" target="_blank">Project Website</a>
+          <a class="tag" href="https://arxiv.org/pdf/2410.16464" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2410.16464" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://yueqis.github.io/API-Based-Agent/" target="_blank">Project Website</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2025.findings-acl.577/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="sea-vl">
           <span class="papertitle">Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia</span><br>
           Samuel Cahyawijaya, Holy Lovenia, Joel Ruben Antony Moniz, Tack Hwa Wong, Mohammad Rifqi Farhansyah, Thant Thiri Maung, Frederikus Hudi, David Anugraha, Muhammad Ravi Shulthan Habibi, Muhammad Reza Qorib, Amit Agarwal, Joseph Marvin Imperial, Hitesh Laxmichand Patel, Vicky Feliren, Bahrul Ilmi Nasution, Manuel Antonio Rufino, Genta Indra Winata, Rian Adam Rajagede, Carlos Rafael Catalan, Mohamed Fazli Imam, Priyaranjan Pattnayak, Salsabila Zahirah Pranida, Kevin Pratama, Yeshil Bangera, Adisai Na-Thalang, Patricia Nicole Monderin, <span class="me">Yueqi Song</span>, Christian Simon, Lynnette Hui Xian Ng, et al.<br>
           <span class="conf">ACL 2025</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2503.07920" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2503.07920" target="_blank">Abstract</a>
+          <a class="tag" href="https://arxiv.org/pdf/2503.07920" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2503.07920" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2025.acl-long.916/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="pangea">
           <span class="papertitle">Pangea: A Fully Open Multilingual Multimodal LLM for 39 Languages</span><br>
@@ -256,29 +252,63 @@
         <p class="paper" id="multilingual-vr">
           <span class="papertitle">What Is Missing in Multilingual Visual Reasoning and How to Fix It</span><br>
           <span class="me">Yueqi Song</span>, Simran Khanuja, Graham Neubig<br>
-          <span class="conf">NAACL 2025 Findings</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2403.01404" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2403.01404" target="_blank">Abstract</a>
+          <span class="conf">NAACL 2025 (Findings)</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2403.01404" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2403.01404" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2025.findings-naacl.144/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="transcreation">
           <span class="badge">🏆 Best Paper</span><br>
-          <span class="papertitle"><em>An image speaks a thousand words, but can everyone listen?</em><br>On translating images for cultural relevance</span><br>
+          <span class="papertitle"><em>An image speaks a thousand words, but can everyone listen?</em><br>On image transcreation for cultural relevance</span><br>
           Simran Khanuja, Sathyanarayanan Ramamoorthy, <span class="me">Yueqi Song</span>, Graham Neubig<br>
           <span class="conf">EMNLP 2024 <strong>(Best Paper Award)</strong></span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2404.01247" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2404.01247" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://machine-transcreation.github.io/image-transcreation/" target="_blank">Project Website</a><span class="tagsep">|</span><a class="tag" href="https://github.com/simran-khanuja/image-transcreation" target="_blank">Code</a>
+          <a class="tag" href="https://arxiv.org/pdf/2404.01247" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2404.01247" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://machine-transcreation.github.io/image-transcreation/" target="_blank">Project Website</a><span class="tagsep">|</span><a class="tag" href="https://github.com/simran-khanuja/image-transcreation" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2024.emnlp-main.573/" target="_blank">Proceedings</a>
         </p>
         <p class="paper" id="globalbench">
           <span class="papertitle">GlobalBench: A Benchmark for Global Progress in Natural Language Processing</span><br>
           <span class="me">Yueqi Song</span>, Catherine Cui, Simran Khanuja, Pengfei Liu, Fahim Faisal, Alissa Ostapenko, Genta Indra Winata, Alham Fikri Aji, Samuel Cahyawijaya, Yulia Tsvetkov, Antonios Anastasopoulos, Graham Neubig<br>
           <span class="conf">EMNLP 2023</span><br>
-          <a class="tag" href="https://arxiv.org/pdf/2305.14716" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2305.14716" target="_blank">Abstract</a>
+          <a class="tag" href="https://arxiv.org/pdf/2305.14716" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2305.14716" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://aclanthology.org/2023.emnlp-main.875/" target="_blank">Proceedings</a>
         </p>
       </section>
 
+      <section id="preprints">
+        <h2>Preprints</h2>
+        <p class="paper" id="sciprogrambench">
+          <span class="papertitle">SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?</span><br>
+          Yuyang Wu<sup>*</sup>, Qiyao Xue<sup>*</sup>, Zhaoyang Chu<sup>*</sup>, <span class="me">Yueqi Song</span>, Yue Huang, Xujian Wang, Weichen Liu, Guanxing Lu, Filipp Nikitin, Runtian Gao, Sihan Chen, Yuhsiang Wang, Shaoning Hsu, Jingping Nie, Xiangliang Zhang<sup>†</sup>, Graham Neubig<sup>†</sup>, Olexandr Isayev<sup>†</sup><br>
+          <span class="conf">Preprint, 2026</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2612.26678" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2612.26678" target="_blank">Abstract</a>
+        </p>
+        <p class="paper" id="bedbench">
+          <span class="papertitle">Where Do Vision Language Models Fail at 3D Reasoning?</span><br>
+          Khai Le-Duc<sup>*</sup>, Nguyen Kim Hai Bui<sup>*</sup>, An Ngo, Nam D. Hoang, <span class="me">Yueqi Song</span>, Jiarui Liu, Thai Quoc Hoang, Fang Wu, Chris Ngo, Terry Jingchen Zhang, Mona T. Diab, Ran Xu, Silvio Savarese, Xiao-Ming Wu<br>
+          <span class="conf">Preprint, 2026</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2610.39639" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2610.39639" target="_blank">Abstract</a><span class="tagsep">|</span><a class="tag" href="https://leduckhai.github.io/BedBench/" target="_blank">BedBench</a><span class="tagsep">|</span><a class="tag" href="https://github.com/leduckhai/BedBench" target="_blank">Code</a><span class="tagsep">|</span><a class="tag" href="https://huggingface.co/datasets/leduckhai/BedBench" target="_blank">Dataset</a>
+        </p>
+        <p class="paper" id="privacy">
+          <span class="papertitle">Say Something Else: Rethinking Contextual Privacy as Information Sufficiency</span><br>
+          Yunze Xiao, Wenkai Li, Xiaoyuan Wu, Ningshan Ma, <span class="me">Yueqi Song</span>, Weihao Xuan<br>
+          <span class="conf">Under Review</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2604.06409" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2604.06409" target="_blank">Abstract</a>
+        </p>
+        <p class="paper" id="skillweaver">
+          <span class="papertitle">SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills</span><br>
+          Boyuan Zheng<sup>*</sup>, Michael Y. Fatemi<sup>*</sup>, Xiaolong Jin<sup>*</sup>, Zora Zhiruo Wang, Apurva Gandhi, <span class="me">Yueqi Song</span>, Yu Gu, Jayanth Srinivasa, Gaowen Liu, Graham Neubig, Yu Su<br>
+          <span class="conf">Under Review</span><br>
+          <a class="tag" href="https://arxiv.org/pdf/2504.07079" target="_blank">PDF</a><span class="tagsep">|</span><a class="tag" href="https://arxiv.org/abs/2504.07079" target="_blank">Abstract</a>
+        </p>
+      </section>
+
+      <section id="teaching">
+        <h2>Teaching</h2>
+        <p class="svc"><span class="me">Fall 2026</span> &mdash; Teaching Assistant, <a href="https://www.cmu-agents.com/" target="_blank">11-768 AI&nbsp;Agents</a></p>
+        <p class="svc"><span class="me">Spring 2022</span> &mdash; Lead Teaching Assistant, <a href="https://www.cs.cmu.edu/~213/" target="_blank"><span class="course-num">15-213/14-513/15-513</span> Computer Systems</a></p>
+      </section>
+
       <section id="service">
-        <h2>Service</h2>
+        <h2>Academic Service</h2>
         <p class="svc">
-          <span class="me">Area Chair:</span> NeurIPS E&amp;D Track<br>
-          <span class="me">Reviewer:</span> ACL, EMNLP, ICLR, ACL Student Research Workshop, NAACL Student Research Workshop, AfricaNLP Workshop, NeurIPS TS4H Workshop
+          <span class="me">Area Chair</span> &mdash; NeurIPS 2026 Evaluations &amp; Datasets Track<br>
+          <span class="me">Reviewer</span> &mdash; ACL, EMNLP, ICLR, ACL Student Research Workshop, NAACL Student Research Workshop, AfricaNLP Workshop, NeurIPS TS4H Workshop
         </p>
       </section>
     </main>
